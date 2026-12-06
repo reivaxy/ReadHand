@@ -22,8 +22,9 @@ android {
     buildTypes {
         release {
             optimization {
-                enable = true
-                packageScope = setOf("androidx.**", "kotlin.**", "kotlinx.**")
+                // AGP 9.5.3 scoped optimization breaks Kotlin collection class access
+                // during AndroidX Startup initialization on the device.
+                enable = false
             }
         }
     }

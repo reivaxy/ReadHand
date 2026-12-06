@@ -1,30 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:aapt="http://schemas.android.com/aapt"
     android:width="108dp"
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <path android:pathData="M31,63.928c0,0 6.4,-11 12.1,-13.1c7.2,-2.6 26,-1.4 26,-1.4l38.1,38.1L107,108.928l-32,-1L31,63.928z">
-        <aapt:attr name="android:fillColor">
-            <gradient
-                android:endX="85.84757"
-                android:endY="92.4963"
-                android:startX="42.9492"
-                android:startY="49.59793"
-                android:type="linear">
-                <item
-                    android:color="#44000000"
-                    android:offset="0.0" />
-                <item
-                    android:color="#00000000"
-                    android:offset="1.0" />
-            </gradient>
-        </aapt:attr>
-    </path>
+    <!-- Palm facing forward: thumb, index, and middle finger extended. -->
     <path
-        android:fillColor="#FFFFFF"
-        android:fillType="nonZero"
-        android:pathData="M65.3,45.828l3.8,-6.6c0.2,-0.4 0.1,-0.9 -0.3,-1.1c-0.4,-0.2 -0.9,-0.1 -1.1,0.3l-3.9,6.7c-6.3,-2.8 -13.4,-2.8 -19.7,0l-3.9,-6.7c-0.2,-0.4 -0.7,-0.5 -1.1,-0.3C38.8,38.328 38.7,38.828 38.9,39.228l3.8,6.6C36.2,49.428 31.7,56.028 31,63.928h46C76.3,56.028 71.8,49.428 65.3,45.828zM43.4,57.328c-0.8,0 -1.5,-0.5 -1.8,-1.2c-0.3,-0.7 -0.1,-1.5 0.4,-2.1c0.5,-0.5 1.4,-0.7 2.1,-0.4c0.7,0.3 1.2,1 1.2,1.8C45.3,56.528 44.5,57.328 43.4,57.328L43.4,57.328zM64.6,57.328c-0.8,0 -1.5,-0.5 -1.8,-1.2s-0.1,-1.5 0.4,-2.1c0.5,-0.5 1.4,-0.7 2.1,-0.4c0.7,0.3 1.2,1 1.2,1.8C66.5,56.528 65.6,57.328 64.6,57.328L64.6,57.328z"
-        android:strokeWidth="1"
-        android:strokeColor="#00000000" />
+        android:fillColor="#F8C98D"
+        android:strokeColor="#092F36"
+        android:strokeWidth="2"
+        android:strokeLineJoin="round"
+        android:pathData="M44,76 C43,71 39,68 36,63 L29,49 C27,45 29,41 32,41 C35,40 37,42 39,45 L44,54 L44,33 C44,29 46,27 49,27 C52,27 54,29 54,33 L54,49 L57,29 C57,25 59,23 62,24 C65,24 67,27 66,31 L64,51 C66,48 69,48 72,50 C75,51 77,55 77,59 L76,67 C76,72 72,76 69,79 L69,83 L44,83 Z" />
+    <!-- Ring and little fingers curled against the palm. -->
+    <path
+        android:fillColor="#E9AD70"
+        android:strokeColor="#092F36"
+        android:strokeWidth="1.8"
+        android:strokeLineJoin="round"
+        android:pathData="M64,52 C64,49 66,48 69,49 C72,49 73,51 73,54 L72,62 C72,65 70,67 67,66 C64,66 63,64 63,61 Z" />
+    <path
+        android:fillColor="#F8C98D"
+        android:strokeColor="#092F36"
+        android:strokeWidth="1.8"
+        android:strokeLineJoin="round"
+        android:pathData="M73,53 C75,52 77,54 77,57 L76,64 C76,67 74,68 72,67 C70,67 69,65 70,63 L71,56 C71,54 72,53 73,53 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#AC7047"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:pathData="M44,54 C49,57 51,62 49,67 M55,71 C58,69 61,69 64,70" />
+    <path
+        android:fillColor="#55D9CE"
+        android:strokeColor="#092F36"
+        android:strokeWidth="2"
+        android:strokeLineJoin="round"
+        android:pathData="M43,78 L70,78 L70,84 L43,84 Z" />
 </vector>
